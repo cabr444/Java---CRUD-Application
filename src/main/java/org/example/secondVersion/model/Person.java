@@ -1,4 +1,4 @@
-package org.example.firstVersion.model;
+package org.example.secondVersion.model;
 
 import java.util.Date;
 
@@ -7,8 +7,7 @@ public class Person {
       lastName,
       phone,
       email;
-  private Date purchaseDate,
-      finalDate;
+  private Date newUserDate;
 
   // Empty constructor
   public Person (){
@@ -17,13 +16,12 @@ public class Person {
 
   //Parameters constructor
   public Person (String name, String lastName, String phone,
-                 String email, Date purchaseDate, Date finalDate){
+                 String email, Date newUserDate, Date finalDate){
     this.name = name;
     this.lastName = lastName;
     this.phone = phone;
     this.email = email;
-    this.purchaseDate = purchaseDate;
-    this.finalDate = finalDate;
+    this.newUserDate = newUserDate;
   }
 
   // Getters and setters
@@ -59,20 +57,12 @@ public class Person {
     this.email = email;
   }
 
-  public Date getPurchaseDate(){
-    return purchaseDate;
+  public Date getNewUserDate(){
+    return newUserDate;
   }
 
-  public void  setPurchaseDate (Date purchaseDate){
-    this.purchaseDate = purchaseDate;
-  }
-
-  public Date getFinalDate (){
-    return finalDate;
-  }
-
-  public void setFinalDate (Date finalDate){
-    this.finalDate = finalDate;
+  public void setNewUserDate(Date newUserDate){
+    this.newUserDate = newUserDate;
   }
 
   //toString Method
@@ -84,8 +74,6 @@ public class Person {
         ", userName='" + lastName + '\'' +
         ", phone='" + phone + '\'' +
         ", email='" + email + '\'' +
-        ", purchaseDate=" + purchaseDate +
-        ", finalDate=" + finalDate +
-        '}';
+        ", purchaseDate=" + newUserDate + '}';
   }
 }

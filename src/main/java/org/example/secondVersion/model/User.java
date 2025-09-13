@@ -1,4 +1,4 @@
-package org.example.firstVersion.model;
+package org.example.secondVersion.model;
 
 import java.util.Date;
 
